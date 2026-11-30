@@ -19,7 +19,7 @@ Each log dashboard has the same layout: a log-volume chart by `detected_level`, 
 Wired from `apps/monitoring/grafana/helm-release.yaml` sidecar URLs:
 
 - **App Logs** — adguard, atuin, home-assistant, keycloak, nextcloud, ntfy, wiki-js
-- **Infra Logs** — cert-manager, cloudnative-pg, crowdsec, flux-system, kube-system, traefik
+- **Infra Logs** — cert-manager, cloudnative-pg, crowdsec, flux-system, kube-system, renovate, traefik
 - **Media Logs** — *arr, deluge, plex, etc.
 
 **Not provisioned** (no Alloy log shipping): `dashboards/logs/games/`, `dashboards/logs/monitoring/`, error-pages, nvidia, reflector, reloader. JSON files remain for reference or if collection is re-enabled.
