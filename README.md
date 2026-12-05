@@ -18,7 +18,7 @@ Each log dashboard has the same layout: a log-volume chart by `detected_level`, 
 
 Wired from `apps/monitoring/grafana/helm-release.yaml` sidecar URLs:
 
-- **App Logs** — adguard, atuin, home-assistant, keycloak, nextcloud, ntfy, wiki-js
+- **App Logs** — adguard, atuin, home-assistant, keycloak, nextcloud, ntfy
 - **Infra Logs** — cert-manager, cloudnative-pg, crowdsec, flux-system, kube-system, renovate, traefik
 - **Media Logs** — *arr, deluge, plex, etc.
 
@@ -31,6 +31,7 @@ Prometheus-backed, all provisioned in the **System** folder. Most are upstream e
 | Dashboard | Source |
 | --- | --- |
 | `adguard/` | [henrywhitaker3/adguard-exporter](https://github.com/henrywhitaker3/adguard-exporter) |
+| `cert-manager/` | [Grafana 20842](https://grafana.com/grafana/dashboards/20842), `cluster` label and ACME panels removed |
 | `cloudnative-pg/` | [Grafana 20417](https://grafana.com/grafana/dashboards/20417) |
 | `crowdsec/` | [crowdsecurity/grafana-dashboards](https://github.com/crowdsecurity/grafana-dashboards) (v5 overview) |
 | `exportarr/` | [onedr0p/exportarr](https://github.com/onedr0p/exportarr) `dashboard2.json`, SABnzbd row removed |
@@ -38,8 +39,10 @@ Prometheus-backed, all provisioned in the **System** folder. Most are upstream e
 | `k3s/` | Container panels rewritten for containerd cAdvisor labels |
 | `node-exporter/` | [Grafana 1860](https://grafana.com/grafana/dashboards/1860) (Node Exporter Full) |
 | `ntfy/` | ntfy server metrics |
+| `oauth2-proxy/` | Written here (no community dashboard covers the Prometheus metrics): status codes, denials, latency |
 | `smartctl/` | [Grafana 22604](https://grafana.com/grafana/dashboards/22604) |
 | `traefik/` | [Grafana 17347](https://grafana.com/grafana/dashboards/17347) |
+| `zfs/` | [Grafana 24987](https://grafana.com/grafana/dashboards/24987) (ZFS / Overview), SMART panels removed (smartctl's `instance` is a pod IP) |
 
 Prometheus scrapes most targets every 60s, but exporters that poll an app API on each scrape (exportarr, Plex, Home Assistant, …) run at 4m. A rate window needs two samples, so use `$__rate_interval` rather than fixed `[1m]`/`[5m]` windows, and set a panel min interval of `4m` on dashboards for 4m targets (as `exportarr/` does).
 
