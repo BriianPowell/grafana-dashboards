@@ -122,7 +122,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -214,7 +214,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -366,7 +366,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -495,7 +495,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -626,7 +626,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -722,7 +722,7 @@
         }
       ],
       "type": "stat",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -815,7 +815,7 @@
       ],
       "title": "Indexer Latency",
       "type": "timeseries",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -908,7 +908,7 @@
       ],
       "title": "User Agent Queries",
       "type": "timeseries",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -977,7 +977,7 @@
       ],
       "title": "Queries by Indexer",
       "type": "piechart",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -1042,7 +1042,7 @@
       ],
       "title": "Grabs by Indexer",
       "type": "piechart",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -1111,7 +1111,7 @@
       ],
       "title": "Queries by User Agent",
       "type": "piechart",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -1176,7 +1176,7 @@
       ],
       "title": "Grabs by User Agent",
       "type": "piechart",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -1403,7 +1403,7 @@
         }
       ],
       "type": "table",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "datasource": {
@@ -1550,7 +1550,7 @@
         }
       ],
       "type": "table",
-      "interval": "4m"
+      "interval": "8m"
     },
     {
       "collapsed": true,
@@ -1641,7 +1641,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -1732,7 +1732,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -1841,7 +1841,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2012,7 +2012,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2081,7 +2081,7 @@
           ],
           "title": "Qualities",
           "type": "bargauge",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2185,7 +2185,7 @@
           ],
           "title": "Network",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2277,7 +2277,7 @@
           ],
           "title": "Disk",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2424,7 +2424,7 @@
             }
           ],
           "type": "table",
-          "interval": "4m"
+          "interval": "8m"
         }
       ],
       "repeat": "radarr_instance",
@@ -2521,7 +2521,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2612,7 +2612,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2706,7 +2706,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2780,7 +2780,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2858,7 +2858,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -2932,7 +2932,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3000,7 +3000,7 @@
           ],
           "title": "Qualities",
           "type": "bargauge",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3104,7 +3104,7 @@
           ],
           "title": "Network",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3198,7 +3198,7 @@
           ],
           "title": "Disk Used",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3345,7 +3345,7 @@
             }
           ],
           "type": "table",
-          "interval": "4m"
+          "interval": "8m"
         }
       ],
       "repeat": "sonarr_instance",
@@ -3442,7 +3442,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3533,7 +3533,7 @@
             }
           ],
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3678,7 +3678,7 @@
           ],
           "title": "Songs",
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3757,7 +3757,7 @@
           ],
           "title": "Artists",
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3848,7 +3848,7 @@
           ],
           "title": "Albums",
           "type": "stat",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -3916,7 +3916,7 @@
           ],
           "title": "Song Qualities",
           "type": "bargauge",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -4020,7 +4020,7 @@
           ],
           "title": "Network",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -4113,7 +4113,7 @@
           ],
           "title": "Disk Used",
           "type": "timeseries",
-          "interval": "4m"
+          "interval": "8m"
         },
         {
           "datasource": {
@@ -4261,7 +4261,7 @@
             }
           ],
           "type": "table",
-          "interval": "4m"
+          "interval": "8m"
         }
       ],
       "repeat": "lidarr_instance",
