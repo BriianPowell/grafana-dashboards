@@ -45,6 +45,7 @@ Prometheus-backed, all provisioned in the **System** folder. Most are upstream e
 | `home-assistant/` | Written here from the `hass_*` metrics: availability, state-change noise, power, energy, batteries |
 | `k3s/` | Container panels rewritten for containerd cAdvisor labels |
 | `keycloak/` | Written here from the `keycloak_*` Quarkus metrics (the community dashboards use older WildFly names) |
+| `loki/` | Written here from Loki's own `loki_*` metrics (ingest, push and query latency, discarded samples, streams, retention) |
 | `node-exporter/` | [Grafana 1860](https://grafana.com/grafana/dashboards/1860) (Node Exporter Full) |
 | `nextcloud/` | [Grafana 11033](https://grafana.com/grafana/dashboards/11033) |
 | `ntfy/` | ntfy server metrics |
