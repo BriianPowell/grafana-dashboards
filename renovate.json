@@ -16,5 +16,45 @@
   "dependencyDashboard": {
     "enabled": true
   },
-  "automerge": false
+  "minimumReleaseAge": "3 days",
+  "packageRules": [
+    {
+      "description": "Default: every update is a pull request that GitHub auto-merges as soon as you approve it. Rules below send minor and patch updates straight to main instead.",
+      "matchPackageNames": [
+        "*"
+      ],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true
+    },
+    {
+      "description": "Minor, patch, digest and pin updates are pushed straight to main once the pre-commit workflow passes on the branch (the Renovate App is on the ruleset bypass list, and the workflow runs on renovate/** pushes). Only workflow actions and pre-commit hooks are managed here, never the dashboards. prCreation waits for the checks, so a pull request only appears if they fail.",
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest"
+      ],
+      "automerge": true,
+      "automergeType": "branch",
+      "platformAutomerge": false,
+      "prCreation": "not-pending"
+    },
+    {
+      "description": "A major version always gets its own pull request, labelled major, and needs a review. It merges (GitHub auto-merge) as soon as you approve it. rebaseWhen=conflicted keeps Renovate from force-pushing, which would dismiss that approval, just because main moved.",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true,
+      "prCreation": "immediate",
+      "rebaseWhen": "conflicted",
+      "labels": [
+        "dependencies",
+        "major"
+      ]
+    }
+  ]
 }
